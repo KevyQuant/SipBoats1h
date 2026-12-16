@@ -36,7 +36,7 @@ APCA_API_SECRET_KEY=your_alpaca_secret_key_here
 Install the official `alpaca-py` SDK and `python-dotenv` to load your `.env` credentials:
 
 ```bash
-pip install alpaca-py python-dotenv pandas
+pip install alpaca-py python-dotenv pandas or pip install -r requirements.txt
 ```
 
 ### 3. Run the Program
